@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAG Kalimoni Juja</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<h2>KAG Kalimoni Juja</h2>
+<div>
+<a href="#home">Home</a>
+<a href="#sermons">Sermons</a>
+<a href="#events">Events</a>
+<a href="#gallery">Gallery</a>
+<a href="#giving">Giving</a>
+<a href="#prayer">Prayer</a>
+</div>
+</nav>
+
+<header id="home" class="hero">
+<h1>Welcome to KAG Kalimoni Juja</h1>
+<p>Experience God's Presence • Grow in Faith • Serve with Love</p>
+<button onclick="document.getElementById('events').scrollIntoView()">Upcoming Events</button>
+</header>
+
+<section id="countdown">
+<h2>Next Sunday Service Countdown</h2>
+<div class="countdown">
+<span id="days">0</span> Days
+<span id="hours">0</span> Hours
+<span id="minutes">0</span> Minutes
+<span id="seconds">0</span> Seconds
+</div>
+</section>
+
+<section id="verse">
+<h2>Daily Bible Verse</h2>
+<p id="verseText">Philippians 4:13 — I can do all things through Christ who strengthens me.</p>
+</section>
+
+<section id="sermons">
+<h2>Latest Sermons</h2>
+<div class="card">The Secret Sin and Its Consequences</div>
+<div class="card">Walking by Faith</div>
+<div class="card">The Power of Prayer</div>
+</section>
+
+<section id="events">
+<h2>Event Registration</h2>
+<form onsubmit="event.preventDefault();alert('Registration received!');">
+<input placeholder="Name" required>
+<input placeholder="Phone" required>
+<button type="submit">Register</button>
+</form>
+</section>
+
+<section id="gallery">
+<h2>Church Gallery</h2>
+<p>Add your church photos here.</p>
+</section>
+
+<section id="livestream">
+<h2>Live Stream</h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/live_stream?channel=YOUR_CHANNEL_ID"></iframe>
+</section>
+
+<section id="giving">
+<h2>Tithes & Offerings</h2>
+<p>M-Pesa Number: 0727330355</p>
+</section>
+
+<section id="prayer">
+<h2>Prayer Requests</h2>
+<form onsubmit="event.preventDefault();alert('Prayer request submitted');">
+<input placeholder="Your Name">
+<textarea placeholder="Prayer Request"></textarea>
+<button type="submit">Submit</button>
+</form>
+</section>
+
+<footer>© 2026 KAG Kalimoni Juja</footer>
+<script src="script.js"></script>
+</body>
+</html>
